@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "teleagent": {
+      "command": "./scripts/agy-teleagent-mcp",
+      "args": [
+        "serve"
+      ],
+      "timeoutSeconds": 600
+    }
+  }
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="TeleAgent Subagent">
+  <defs>
+    <linearGradient id="ta-bg" x1="16" y1="14" x2="112" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2547"/>
+      <stop offset="55%" stop-color="#1A448A"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="ta-accent" x1="28" y1="28" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded badge with ~10% safe transparent margin (13..115) -->
+  <rect x="13" y="13" width="102" height="102" rx="24" fill="url(#ta-bg)" stroke="#38BDF8" stroke-opacity="0.75" stroke-width="2.5"/>
+  <!-- Subagent relay link arcs -->
+  <path d="M36 86 C36 68, 50 64, 64 64 C78 64, 92 68, 92 86" fill="none" stroke="url(#ta-accent)" stroke-width="5" stroke-linecap="round"/>
+  <!-- Stylized T emblem -->
+  <path d="M36 41 H92" fill="none" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round"/>
+  <path d="M64 41 V88" fill="none" stroke="#F8FAFC" stroke-width="9" stroke-linecap="round"/>
+  <!-- Subagent satellite nodes -->
+  <circle cx="36" cy="88" r="7.5" fill="#38BDF8" stroke="#0F2547" stroke-width="2.5"/>
+  <circle cx="92" cy="88" r="7.5" fill="#38BDF8" stroke="#0F2547" stroke-width="2.5"/>
+  <circle cx="64" cy="88" r="7.5" fill="#F8FAFC" stroke="#0F2547" stroke-width="2.5"/>
+</svg>

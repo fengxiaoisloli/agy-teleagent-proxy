@@ -1,0 +1,46 @@
+# 项目内临时文件与中间产物（严禁入库）
+.tmp/
+*.tmp
+*.bak
+
+# 本地内部开发文档（仅留本机，不随公开仓库分发）
+TASK.md
+docs/protocol-audit.md
+
+# 编译产物与二进制
+/bin/
+/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+
+# 个人凭据、状态与本地配置（严禁入库）
+auth.json
+state.json
+token.json
+token.txt
+*.token
+*.key
+*.pem
+.env
+.env.*
+*.pcap
+*.pcapng
+*.har
+
+# 日志文件
+*.log
+logs/
+
+# 系统与编辑器垃圾
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json

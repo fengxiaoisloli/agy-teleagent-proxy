@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "teleagent-subagent",
+  "displayName": "TeleAgent Subagent",
+  "version": "0.1.0",
+  "description": "通过零依赖 Go Stdio MCP Server 将 TeleAgent 云端模型接入 Antigravity，提供只读调研、沙箱写码与受控测试闭环子代理能力。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "检查 TeleAgent 账号登录状态、积分余额与可用模型",
+    "委派 TeleAgent 只读子代理审查当前工作区的关键模块",
+    "委派 TeleAgent 写码子代理为指定模块补充单元测试"
+  ],
+  "author": {
+    "name": "fengxiaoisloli",
+    "url": "https://github.com/fengxiaoisloli"
+  },
+  "homepage": "https://github.com/fengxiaoisloli/agy-teleagent-proxy",
+  "repository": "https://github.com/fengxiaoisloli/agy-teleagent-proxy",
+  "license": "MIT",
+  "keywords": [
+    "teleagent",
+    "subagent",
+    "mcp",
+    "kimi",
+    "qwen"
+  ]
+}
